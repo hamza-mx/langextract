@@ -1,0 +1,99 @@
+[
+  {
+    "class": "person",
+    "text": "Hamza Khan",
+    "attributes": {
+      "role": "candidate"
+    }
+  },
+  {
+    "class": "email",
+    "text": "hamzakhan@email.com",
+    "attributes": null
+  },
+  {
+    "class": "phone",
+    "text": "+91 9876543210",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "C++",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Python",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Java",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "JavaScript",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Data Structures and Algorithms",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "OOPS",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "DBMS",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Operating Systems",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "MongoDB",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Express.js",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "React.js",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Node.js",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Git",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Firebase",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Redux",
+    "attributes": null
+  },
+  {
+    "class": "skill",
+    "text": "Linux",
+    "attributes": null
+  }
+]

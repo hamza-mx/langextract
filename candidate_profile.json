@@ -1,0 +1,28 @@
+{
+  "name": "Hamza Khan",
+  "email": "hamzakhan@email.com",
+  "phone": "+91 9876543210",
+  "skills": [
+    "C++",
+    "Python",
+    "Java",
+    "JavaScript",
+    "Data Structures and Algorithms",
+    "OOPS",
+    "DBMS",
+    "Operating Systems",
+    "MongoDB",
+    "Express.js",
+    "React.js",
+    "Node.js",
+    "Git",
+    "Firebase",
+    "Redux",
+    "Linux"
+  ],
+  "education": [
+    "Bachelor of Technology (B.Tech) in Computer Science Indian Institute of Information Technology, Lucknow Expected Graduation: 2025 CGPA: 8.5/10"
+  ],
+  "organizations": [],
+  "projects": []
+}

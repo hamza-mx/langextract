@@ -1,0 +1,53 @@
+Hamza Khan
+Email: hamzakhan@email.com
+Phone: +91 9876543210
+LinkedIn: linkedin.com/in/hamzakhan
+GitHub: github.com/hamzakhan
+
+----------------------------------------
+EDUCATION
+----------------------------------------
+Bachelor of Technology (B.Tech) in Computer Science
+Indian Institute of Information Technology, Lucknow
+Expected Graduation: 2025
+CGPA: 8.5/10
+
+----------------------------------------
+TECHNICAL SKILLS
+----------------------------------------
+Languages: C++, Python, Java, JavaScript
+Core CS: Data Structures and Algorithms, OOPS, DBMS, Operating Systems
+Web: MongoDB, Express.js, React.js, Node.js
+Tools: Git, Firebase, Redux, Linux
+
+----------------------------------------
+EXPERIENCE
+----------------------------------------
+Research Intern
+Worked on Intrusion Detection Systems in Autonomous Vehicles (Internet of Vehicles).
+Implemented deep learning based detection pipelines and improved anomaly detection accuracy.
+
+Software Development Intern
+Built internal dashboards and automation APIs for data processing and reporting.
+
+----------------------------------------
+PROJECTS
+----------------------------------------
+E2C - E Counselling Platform
+Developed a platform to guide students through counselling, document verification,
+hostel processes, and interaction with seniors.
+Built using MERN stack with authentication and document management features.
+
+RAG-based Question Answering System
+Implemented document retrieval pipelines using embeddings and LLMs to answer queries
+from large knowledge bases.
+
+Facial Burn Degree Detection
+Built a deep learning model using CNNs to classify burn severity levels from images.
+
+----------------------------------------
+POSITIONS OF RESPONSIBILITY
+----------------------------------------
+Coordinator, Estrella - Music Society of IIIT Lucknow
+Led a team of 60+ members, managed logistics of college fests,
+increased sponsorships 3x, and boosted social media reach by 50%
